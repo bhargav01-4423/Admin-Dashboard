@@ -52,7 +52,7 @@ Admin-Dashboard/
 
 1. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/bhargav01-4423/Admin-Dashboard.git
    ```
 2. Open the downloaded project folder.
 3. Open `index.html` in your browser.
